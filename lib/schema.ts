@@ -87,6 +87,29 @@ export function localBusinessSchema() {
       longitude: site.geo.lng,
     },
     areaServed: areaServed(),
+    // Second studio, inside NITA Gallery in Surry Hills.
+    department: [
+      {
+        "@type": ["ProfessionalService", "LocalBusiness"],
+        name: "Nick Brand Photography studio at NITA Gallery",
+        url: "https://www.nitagallery.com.au/photo-studio",
+        telephone: site.phoneIntl,
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "68 Campbell Street",
+          addressLocality: "Surry Hills",
+          addressRegion: "NSW",
+          postalCode: "2010",
+          addressCountry: "AU",
+        },
+        containedInPlace: {
+          "@type": "ArtGallery",
+          "@id": "https://www.nitagallery.com.au/#gallery",
+          name: "NITA Gallery",
+          url: "https://www.nitagallery.com.au/",
+        },
+      },
+    ],
     // Topic association — what this business is actually expert in.
     knowsAbout: [
       "Corporate headshot photography",

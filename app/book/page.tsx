@@ -93,8 +93,8 @@ export default async function BookPage({
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-[1.05rem] leading-relaxed text-muted">
             Check live availability and secure your shoot in under a minute.
-            Studio in Lane Cove — or on-site at your office, anywhere across
-            Sydney.
+            Studios in Lane Cove and Surry Hills — or on-site at your office,
+            anywhere across Sydney.
           </p>
         </Container>
       </section>

@@ -15,7 +15,7 @@ const crumbs = [
 
 const contactTitle = `Contact Nick Brand Photography | Sydney Photographer`;
 const contactDescription =
-  "Get in touch with Nick Brand Photography. Studio at 84 Centennial Avenue, Lane Cove NSW. Call 0403 835 467 or book a session online.";
+  "Get in touch with Nick Brand Photography. Studios at 84 Centennial Avenue, Lane Cove and inside NITA Gallery, 68 Campbell Street, Surry Hills. Call 0403 835 467 or book online.";
 
 export const metadata: Metadata = {
   title: contactTitle,
@@ -93,8 +93,8 @@ export default function ContactPage() {
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-[1.05rem] leading-relaxed text-muted">
             Planning headshots, personal branding or a team shoot? Get in
-            touch and Nick will help you choose the right session. Studio in
-            Lane Cove, working across all of Sydney.
+            touch and Nick will help you choose the right session. Studios in
+            Lane Cove and Surry Hills, working across all of Sydney.
           </p>
         </Container>
       </section>
@@ -164,13 +164,24 @@ export default function ContactPage() {
           <div className="flex flex-col justify-center">
             <Eyebrow>The Studio</Eyebrow>
             <h2 className="font-display mt-5 text-3xl text-cream sm:text-4xl">
-              Visit the Lane Cove studio
+              Visit the studios
             </h2>
             <p className="mt-5 text-[1.02rem] leading-relaxed text-muted">
               The studio is a relaxed, private space on Sydney's Lower North
               Shore — easy to reach from the CBD, North Sydney and Chatswood,
               with parking close by. Prefer not to travel? Nick brings a full
               mobile studio to your office for team and on-site shoots.
+            </p>
+            <p className="mt-4 text-[1.02rem] leading-relaxed text-muted">
+              Closer to the city? Nick also has a studio inside{" "}
+              <a
+                href="https://www.nitagallery.com.au/photo-studio"
+                className="text-cream underline underline-offset-4 hover:text-gold"
+              >
+                NITA Gallery
+              </a>
+              , 68 Campbell Street, Surry Hills NSW 2010, a short walk from
+              Central Station.
             </p>
 
             <dl className="mt-8 space-y-5 border-t border-border pt-8">

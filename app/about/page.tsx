@@ -75,8 +75,8 @@ export default function AboutPage() {
             </h1>
             <p className="mt-5 max-w-xl text-[1.05rem] leading-relaxed text-muted">
               Nick Brand is a Sydney-based commercial and portrait photographer
-              with over 20 years of experience. He runs a studio in Lane Cove
-              and works on-site across all of Sydney — from corporate
+              with over 20 years of experience. He runs studios in Lane Cove
+              and Surry Hills (inside NITA Gallery) and works on-site across all of Sydney — from corporate
               boardrooms in the CBD to personal branding shoots on location.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -146,7 +146,9 @@ export default function AboutPage() {
                 Lane Cove on Sydney's Lower North Shore — a relaxed, unhurried
                 space rather than a sterile commercial set. He shoots in the
                 studio and on-site at offices in equal measure, anywhere across
-                Sydney.
+                Sydney. He also has a second studio inside NITA Gallery, 68
+                Campbell Street, Surry Hills, the gallery he opened with the
+                painter Ritushka.
               </p>
               <p>
                 Away from client work, Nick is usually still creating — editing,

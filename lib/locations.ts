@@ -185,11 +185,11 @@ export const locations: Location[] = [
     metaTitle:
       "Personal Branding & Headshots Surry Hills | Nick Brand Photography",
     metaDescription:
-      "Headshots and personal branding photography for Surry Hills creatives, agencies and studios. On-location sessions or the Lane Cove studio. Book with Nick Brand.",
+      "Headshots and personal branding at the Nick Brand Photography studio inside NITA Gallery, 68 Campbell Street, Surry Hills, or on-location. Book with Nick Brand.",
     h1: "Headshots & Personal Branding in Surry Hills",
     intro: [
       "Surry Hills is Sydney's creative quarter — design studios, agencies, tech startups and independent businesses packed into its terraces and warehouses. The professional image here tends to be less corporate and more personal.",
-      "Nick Brand Photography photographs headshots and personal branding sessions for Surry Hills businesses, whether that means a relaxed founder headshot, a full personal branding library or a consistent set of team photos for an agency.",
+      "Nick Brand Photography has a second studio in Surry Hills, inside NITA Gallery at 68 Campbell Street, a few minutes' walk from Central Station. Headshots and personal branding sessions for Surry Hills businesses can be shot there, whether that means a relaxed founder headshot, a full personal branding library or a consistent set of team photos for an agency.",
     ],
     localSignals: [
       "Creative agencies and design studios",
@@ -198,15 +198,15 @@ export const locations: Location[] = [
       "Hospitality and small-business owners",
     ],
     logistics:
-      "Personal branding and headshot sessions can be photographed on-location around Surry Hills or at the Lane Cove studio, with on-site team days available for agencies.",
+      "Personal branding and headshot sessions can be photographed at the Surry Hills studio inside NITA Gallery, on-location around Surry Hills, or at the Lane Cove studio, with on-site team days available for agencies.",
     gettingThere:
-      "Surry Hills is a twenty-minute drive from Lane Cove outside peak, or a short walk from Central for anyone travelling by train. Because so much of the work here is on-location, the practical question is usually less about travel and more about which streets and interiors suit the brand.",
+      "The Surry Hills studio is inside NITA Gallery at 68 Campbell Street, a short walk from Central Station; parking nearby is tight, but there is a car park across the road. Because so much of the work here is on-location, the practical question is usually less about travel and more about which streets and interiors suit the brand.",
     onSiteNote:
       "Agency spaces in Surry Hills are often converted terraces and warehouses — high ceilings and character, but narrow stairs and limited floor space. A backdrop setup needs about three metres by three metres of clear floor; where that isn't available, the area's brick walls, laneways and studio interiors work as natural backgrounds instead, which usually suits a creative business better anyway.",
     faqs: [
       {
         q: "Do you photograph creative teams and agencies in Surry Hills?",
-        a: "Yes. Agency and studio teams are regularly photographed in Surry Hills, either on-site or at the Lane Cove studio, with a look that suits a creative business rather than a strictly corporate one.",
+        a: "Yes. Agency and studio teams are regularly photographed in Surry Hills, on-site, at the Surry Hills studio inside NITA Gallery, or at the Lane Cove studio, with a look that suits a creative business rather than a strictly corporate one.",
       },
       {
         q: "Can you do personal branding shoots around Surry Hills?",

@@ -146,9 +146,29 @@ export default function AboutPage() {
                 Lane Cove on Sydney's Lower North Shore — a relaxed, unhurried
                 space rather than a sterile commercial set. He shoots in the
                 studio and on-site at offices in equal measure, anywhere across
-                Sydney. He also has a second studio inside NITA Gallery, 68
-                Campbell Street, Surry Hills, the gallery he opened with the
-                painter Ritushka.
+                Sydney. He also has a second studio inside{" "}
+                <a
+                  href="https://www.nitagallery.com.au/"
+                  className="text-cream underline underline-offset-4 hover:text-gold"
+                >
+                  NITA Gallery
+                </a>
+                , 68 Campbell Street, Surry Hills, the gallery he opened with the
+                painter{" "}
+                <a
+                  href="https://www.ritushka.com/about"
+                  className="text-cream underline underline-offset-4 hover:text-gold"
+                >
+                  Ritushka
+                </a>
+                . His fine-art series,{" "}
+                <a
+                  href="https://www.fiftypagesofshades.com/"
+                  className="text-cream underline underline-offset-4 hover:text-gold"
+                >
+                  Fifty Pages of Shades
+                </a>
+                , hangs there in limited editions.
               </p>
               <p>
                 Away from client work, Nick is usually still creating — editing,

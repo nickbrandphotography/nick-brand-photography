@@ -20,12 +20,22 @@ export default function Footer() {
             </p>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">
               Sydney corporate headshot &amp; personal branding photographer.
-              Studio in Lane Cove, on-site across Greater Sydney.
+              Studios in Lane Cove and Surry Hills, on-site across Greater Sydney.
             </p>
             <address className="mt-6 space-y-1.5 text-sm not-italic text-muted">
               <p>
                 {site.address.street}, {site.address.suburb}{" "}
                 {site.address.state} {site.address.postcode}
+              </p>
+              <p>
+                68 Campbell Street, Surry Hills NSW 2010 (inside{" "}
+                <a
+                  href="https://www.nitagallery.com.au/photo-studio"
+                  className="transition-colors hover:text-gold underline underline-offset-2"
+                >
+                  NITA Gallery
+                </a>
+                )
               </p>
               <p>
                 <a

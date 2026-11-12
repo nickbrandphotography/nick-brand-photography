@@ -114,6 +114,18 @@ export default function LocationPageTemplate({
                   {location.gettingThere}
                 </p>
               ) : null}
+              {location.studioLink ? (
+                <p className="text-[1.05rem] leading-relaxed text-muted">
+                  {location.studioLink.before}
+                  <a
+                    href={location.studioLink.href}
+                    className="text-cream underline underline-offset-4 hover:text-gold"
+                  >
+                    {location.studioLink.label}
+                  </a>
+                  {location.studioLink.after}
+                </p>
+              ) : null}
               {location.onSiteNote ? (
                 <p className="text-[1.05rem] leading-relaxed text-muted">
                   {location.onSiteNote}

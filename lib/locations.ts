@@ -26,6 +26,8 @@ export type Location = {
    * precinct, so this is real local detail rather than padding.
    */
   gettingThere?: string;
+  /** Optional sentence with one in-text link, rendered after gettingThere. */
+  studioLink?: { before: string; label: string; href: string; after: string };
   /** What an on-site mobile studio needs in this kind of building. */
   onSiteNote?: string;
   faqs: FAQ[];
@@ -201,6 +203,12 @@ export const locations: Location[] = [
       "Personal branding and headshot sessions can be photographed at the Surry Hills studio inside NITA Gallery, on-location around Surry Hills, or at the Lane Cove studio, with on-site team days available for agencies.",
     gettingThere:
       "The Surry Hills studio is inside NITA Gallery at 68 Campbell Street, a short walk from Central Station; parking nearby is tight, but there is a car park across the road. Because so much of the work here is on-location, the practical question is usually less about travel and more about which streets and interiors suit the brand.",
+    studioLink: {
+      before: "While you are there, look around ",
+      label: "NITA Gallery",
+      href: "https://www.nitagallery.com.au/",
+      after: ": Nick's Fifty Pages of Shades prints and Ritushka's abstract paintings hang in the same room.",
+    },
     onSiteNote:
       "Agency spaces in Surry Hills are often converted terraces and warehouses — high ceilings and character, but narrow stairs and limited floor space. A backdrop setup needs about three metres by three metres of clear floor; where that isn't available, the area's brick walls, laneways and studio interiors work as natural backgrounds instead, which usually suits a creative business better anyway.",
     faqs: [

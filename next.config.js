@@ -1,9 +1,15 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-    // Serve AVIF (smaller than WebP) when the browser supports it, falling
-    // back to WebP. Improves LCP on this image-heavy photography site.
-    formats: ["image/avif", "image/webp"],
+    // Vercel's Image Optimization is not used: the free plan's 5,000 monthly
+    // transformations ran out (Dec 2026) and further images then fail to load.
+    // scripts/build-image-variants.mjs makes the resized WebP copies before
+    // every dev/build run, and this loader points next/image at them.
+    // The widths here must match WIDTHS in the script and the loader.
+    loader: "custom",
+    loaderFile: "./lib/image-loader.js",
+    deviceSizes: [640, 1080, 1920],
+    imageSizes: [128, 384],
   },
 
   /**
@@ -49,6 +55,16 @@ const nextConfig = {
           {
             key: "Cache-Control",
             value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      {
+        // Resized copies keep their name when a photo is replaced, so a week.
+        source: "/_img/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=604800, stale-while-revalidate=86400",
           },
         ],
       },

@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
@@ -150,6 +151,7 @@ fbq('track', 'PageView');`}
             </noscript>
           </>
         ) : null}
+        <Analytics />
       </body>
     </html>
   );
